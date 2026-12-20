@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Website</title>
+  <style>
+    /* Remove all default spacing so images touch the screen edges and each other */
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #000;
+    }
+
+    .column {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    .column img {
+      display: block;      /* removes the small gap browsers add under inline images */
+      width: 100%;         /* fills the full screen width, any image size works */
+      height: auto;        /* keeps each image's original proportions */
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="column">
+    <!-- Replace the file names below with your own uploaded image names -->
+    <img src="image1.jpg" alt="Picture 1">
+    <img src="image2.jpg" alt="Picture 2">
+    <img src="image3.jpg" alt="Picture 3">
+  </div>
+</body>
+</html>
